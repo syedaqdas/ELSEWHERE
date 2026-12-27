@@ -1,0 +1,38 @@
+name: elsewhere
+description: "ELSEWHERE — 24 hours in someone else's world. Standalone offline edition."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^17.5.0
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+  intl: ^0.20.2
+  uuid: ^4.6.0
+  google_fonts: ^8.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/branding/elsewhere_icon.png"
+  adaptive_icon_background: "#0E0E11"
+  adaptive_icon_foreground: "assets/branding/elsewhere_icon_foreground.png"
+  min_sdk_android: 24
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/

@@ -1,0 +1,78 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE & local machine files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+android/elsewhere_android.iml
+android/local.properties
+android/.kotlin/
+android/.cxx/
+android/captures/
+
+# Flutter / Dart / Gradle build outputs & caches
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+/android/.gradle/
+/android/app/debug
+/android/app/profile
+/android/app/release
+*.apk
+*.aab
+
+# Symbolication & obfuscation maps
+app.*.symbols
+app.*.map.json
+
+# Environment & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+credentials*
+secrets*
+*.secret
+*.pem
+*.key
+
+# Release signing secrets & private keystores (NEVER commit)
+android/elsewhere-release.jks
+android/key.properties
+android/*.jks
+android/*.keystore
+android/*.p12
+android/app/*.jks
+android/app/*.keystore
+android/app/*.p12
+*.jks
+*.keystore
+*.p12
+key.properties
+google-services.json
+
+# Local-only backend planning & superseded drafts (not part of standalone public release)
+firebase.json
+firestore.rules
+firestore.indexes.json
+FIREBASE_SETUP.md
+DEVELOPMENT_PROGRESS.md
+TESTING_REPORT.md
